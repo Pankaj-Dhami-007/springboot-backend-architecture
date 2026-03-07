@@ -1,0 +1,13 @@
+spring:
+  application:
+   name:
+    list
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/list_api_db
+    username: root
+    password: Dhami@123
+
+  jpa:
+    hibernate:
+      ddl-auto: update
