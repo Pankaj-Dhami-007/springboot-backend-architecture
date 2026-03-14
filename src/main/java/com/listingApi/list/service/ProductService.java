@@ -22,7 +22,7 @@ public interface ProductService {
             String direction
     );
 
-    Page<ProductResponse> searchProducts(
+    PageResponse<ProductResponse> searchProducts(
             String keyword,
             int page,
             int size,
