@@ -70,7 +70,7 @@ public class ProductController {
     }
 
     @GetMapping("/search")
-    public ResponseEntity<ApiResponse<Page<ProductResponse>>> searchProducts(
+    public ResponseEntity<ApiResponse<PageResponse<ProductResponse>>> searchProducts(
             @RequestParam String keyword,
             @RequestParam(defaultValue = "0") int page,
             @RequestParam(defaultValue = "10") int size,
@@ -78,7 +78,7 @@ public class ProductController {
             @RequestParam(defaultValue = "asc") String direction
     ) {
 
-        Page<ProductResponse> products =
+        PageResponse<ProductResponse> products =
                 productService.searchProducts(keyword, page, size, sortBy, direction);
 
         return ResponseEntity.ok(
